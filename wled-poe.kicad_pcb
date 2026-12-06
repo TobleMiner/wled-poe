@@ -14643,39 +14643,29 @@
 		(path "/2c9832b2-8d68-4db3-bf18-a039e4e71993/395e060c-968c-43b5-97c3-4deb9d56ea2c")
 		(sheetname "/Logic/")
 		(sheetfile "logic.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "S1" "B1" "B12" "A1" "A12" "B9" "A9" "B4" "A4" "A5" "B5" "A7" "B7"
-					"A6" "B6" "B10" "B11" "A3" "A2" "A10" "A11" "B3" "B2" "A8" "B8"
-				)
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_poly
-			(pts
-				(xy 4 -2.500001) (xy 4 2.500001) (xy -4 2.500001) (xy -4 -2.500001)
-			)
+		(fp_rect
+			(start -4 -2.5)
+			(end 4 2.5)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "72273b95-18ac-4e60-bedd-b65ba648741f")
+			(uuid "81d35b84-9888-44e6-916d-4e711d6e0ae8")
 		)
-		(fp_poly
-			(pts
-				(xy 4 -2.500001) (xy 4 2.500001) (xy -4 2.500001) (xy -4 -2.500001)
-			)
+		(fp_rect
+			(start -4 -2.5)
+			(end 4 2.5)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "5339c1a0-415a-4894-a2c9-50f85c08c480")
+			(uuid "7fe720f5-34b2-422b-9642-d8dee8e2072c")
 		)
 		(pad "" np_thru_hole circle
 			(at -3.75 0 180)
@@ -14692,7 +14682,7 @@
 			(uuid "fdc8eadd-42f4-4531-9b3c-ff53488105d8")
 		)
 		(pad "A1" smd rect
-			(at -2.749999 -0.749999 180)
+			(at -2.75 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -14701,7 +14691,7 @@
 			(uuid "d273a610-b8c1-4baf-8e56-172e08830d76")
 		)
 		(pad "A2" smd rect
-			(at -2.25 -0.750001 180)
+			(at -2.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-TX1+-PadA2)")
@@ -14719,7 +14709,7 @@
 			(uuid "659acdcf-b376-4cc3-a643-23eddddc4039")
 		)
 		(pad "A4" smd rect
-			(at -1.25 -0.749999 180)
+			(at -1.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D13-A)")
@@ -14737,7 +14727,7 @@
 			(uuid "a7046f6e-acba-4597-ae30-6a2ac37eba17")
 		)
 		(pad "A6" smd rect
-			(at -0.249999 -0.75 180)
+			(at -0.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Logic/D+")
@@ -14746,7 +14736,7 @@
 			(uuid "5fb76132-b225-4611-9257-adfb88b688e7")
 		)
 		(pad "A7" smd rect
-			(at 0.249999 -0.75 180)
+			(at 0.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Logic/D-")
@@ -14764,7 +14754,7 @@
 			(uuid "d0de3d2a-509b-4b1f-a917-00147b6970bb")
 		)
 		(pad "A9" smd rect
-			(at 1.250001 -0.75 180)
+			(at 1.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D13-A)")
@@ -14773,7 +14763,7 @@
 			(uuid "c0f36d26-915b-4be5-afe5-6512d5551e7a")
 		)
 		(pad "A10" smd rect
-			(at 1.75 -0.749999 180)
+			(at 1.75 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-RX2--PadA10)")
@@ -14782,7 +14772,7 @@
 			(uuid "4fab0c9c-6820-4e63-a040-3ee422032ba5")
 		)
 		(pad "A11" smd rect
-			(at 2.249999 -0.75 180)
+			(at 2.25 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-RX2+-PadA11)")
@@ -14791,7 +14781,7 @@
 			(uuid "e6b7ccb0-cb29-4d51-aad8-06b95b1073f0")
 		)
 		(pad "A12" smd rect
-			(at 2.749999 -0.750001 180)
+			(at 2.75 -0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -14800,7 +14790,7 @@
 			(uuid "9abbb525-b5d3-4117-bf07-cbcba0cc9096")
 		)
 		(pad "B1" smd rect
-			(at 2.749999 0.749999 180)
+			(at 2.75 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -14809,7 +14799,7 @@
 			(uuid "50fd1afc-05b8-4d47-a5d1-e2e797682813")
 		)
 		(pad "B2" smd rect
-			(at 2.25 0.750001 180)
+			(at 2.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-TX2+-PadB2)")
@@ -14827,7 +14817,7 @@
 			(uuid "53421c2d-4483-4fe6-b63f-34f05f09a918")
 		)
 		(pad "B4" smd rect
-			(at 1.25 0.749999 180)
+			(at 1.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D13-A)")
@@ -14845,7 +14835,7 @@
 			(uuid "97dd5aff-ce3b-4707-9380-4e615e0fab7d")
 		)
 		(pad "B6" smd rect
-			(at 0.249999 0.75 180)
+			(at 0.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Logic/D+")
@@ -14854,7 +14844,7 @@
 			(uuid "23dc0693-c328-4440-b47f-7aa7a9075196")
 		)
 		(pad "B7" smd rect
-			(at -0.249999 0.75 180)
+			(at -0.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Logic/D-")
@@ -14872,7 +14862,7 @@
 			(uuid "bddc112a-8cb2-42f9-acbc-eb1f41c9f6c1")
 		)
 		(pad "B9" smd rect
-			(at -1.250001 0.75 180)
+			(at -1.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D13-A)")
@@ -14881,7 +14871,7 @@
 			(uuid "9cbfb083-0bbd-4b47-8787-9848dabe2413")
 		)
 		(pad "B10" smd rect
-			(at -1.75 0.749999 180)
+			(at -1.75 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-RX1--PadB10)")
@@ -14890,7 +14880,7 @@
 			(uuid "f47bc890-51a1-450e-8be5-318c28cb65ca")
 		)
 		(pad "B11" smd rect
-			(at -2.249999 0.75 180)
+			(at -2.25 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J7-RX1+-PadB11)")
@@ -14899,7 +14889,7 @@
 			(uuid "0d8cdaf7-1b25-4215-be74-83e3d504365e")
 		)
 		(pad "B12" smd rect
-			(at -2.749999 0.750001 180)
+			(at -2.75 0.75 180)
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -14908,7 +14898,7 @@
 			(uuid "8615c42a-2ea3-48dc-8a9d-50c6fcd6a376")
 		)
 		(pad "S1" thru_hole circle
-			(at -2.4 -2.150001 180)
+			(at -2.4 -2.15 180)
 			(size 1.2 1.2)
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
@@ -14919,7 +14909,18 @@
 			(uuid "e8068f89-4893-48af-8f0c-6c6e1d580738")
 		)
 		(pad "S1" thru_hole circle
-			(at -2.399999 2.15 180)
+			(at -2.4 2.15 180)
+			(size 1.2 1.2)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "SHIELD_S1")
+			(pintype "passive")
+			(uuid "adc944c5-09b8-495b-ac43-b8cecc6fd42a")
+		)
+		(pad "S1" thru_hole circle
+			(at 2.4 -2.15 180)
 			(size 1.2 1.2)
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
@@ -14930,7 +14931,7 @@
 			(uuid "a2311766-3af3-4867-91a0-5fd7bdb75f3d")
 		)
 		(pad "S1" thru_hole circle
-			(at 2.399999 -2.15 180)
+			(at 2.4 2.15 180)
 			(size 1.2 1.2)
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
@@ -14939,17 +14940,6 @@
 			(pinfunction "SHIELD_S1")
 			(pintype "passive")
 			(uuid "d7d2d9f5-d68a-4f2d-92b8-e97c55504f0f")
-		)
-		(pad "S1" thru_hole circle
-			(at 2.4 2.150001 180)
-			(size 1.2 1.2)
-			(drill 0.7)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "SHIELD_S1")
-			(pintype "passive")
-			(uuid "adc944c5-09b8-495b-ac43-b8cecc6fd42a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/3rdparty/C168703.x3d"
@@ -15370,7 +15360,7 @@
 		(uuid "6f802d72-80d9-44d4-86f7-26566838e06e")
 		(at 121.835 177)
 		(property "Reference" "J5"
-			(at -0.672496 -5.994503 0)
+			(at 0 -7.002397 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "25d72367-c36b-4460-bd8e-e54c16ebbd7a")
@@ -15406,7 +15396,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15436,13 +15426,7 @@
 		(path "/5a959a2f-16d3-4128-a380-319a2ea30935/f9ca2bfb-00bd-4f60-899f-8803e88e9db2")
 		(sheetname "/LED out/")
 		(sheetfile "led_out.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.15 -6.05)
@@ -17131,13 +17115,7 @@
 		(path "/f2bae42a-a74d-4caf-ac21-93fd67557edd/daff3c0a-6eaa-4740-9987-ae962f033c2c")
 		(sheetname "/Power management/")
 		(sheetfile "power_management.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "6" "5" "8" "9" "7" "10")
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -10.4 18.9)
@@ -18801,7 +18779,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18831,13 +18809,7 @@
 		(path "/5a959a2f-16d3-4128-a380-319a2ea30935/16c2260e-20ce-4a6d-9a1e-2bdfc8bd270e")
 		(sheetname "/LED out/")
 		(sheetfile "led_out.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.15 -6.05)
@@ -22859,7 +22831,7 @@
 		(uuid "af0b6beb-5783-4597-9a9f-51c25af1aaff")
 		(at 133.55 177)
 		(property "Reference" "J6"
-			(at -0.672496 -5.994503 0)
+			(at 0 -7.002397 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "479646c7-5f86-49a4-af15-a45ad72e4de7")
@@ -22895,7 +22867,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22925,13 +22897,7 @@
 		(path "/5a959a2f-16d3-4128-a380-319a2ea30935/bd931ce7-9f9d-49de-aa5a-e0bbe9372a69")
 		(sheetname "/LED out/")
 		(sheetfile "led_out.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.15 -6.05)
@@ -32105,7 +32071,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32135,13 +32101,7 @@
 		(path "/6c619eab-bce2-4401-b04d-a22544858e15/d606bee9-dba6-488b-a63c-3e5b75a056e3")
 		(sheetname "/Power in/")
 		(sheetfile "power_in.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.45 -5.1)
