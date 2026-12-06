@@ -1497,6 +1497,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D_TVS_Small"
 			(pin_numbers
 				(hide yes)
@@ -2300,10 +2466,22 @@
 		(uuid "abd43258-331a-4558-afaf-83166a95e6fc")
 	)
 	(junction
+		(at 100.33 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42257eeb-c9c0-4d7a-b297-341791782045")
+	)
+	(junction
 		(at 154.94 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63baff80-a1d0-4507-864a-d6f4639eaaca")
+	)
+	(junction
+		(at 100.33 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8643f11e-76a0-45d9-b621-98df79daea75")
 	)
 	(junction
 		(at 152.4 83.82)
@@ -2389,6 +2567,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 95.25) (xy 102.87 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469179d3-cac5-4acb-a29b-270343d1b5ed")
+	)
+	(wire
+		(pts
 			(xy 154.94 73.66) (xy 166.37 73.66)
 		)
 		(stroke
@@ -2409,16 +2597,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 95.25) (xy 107.95 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ecb0ee5-634f-447b-b4c6-eb77454d9c19")
-	)
-	(wire
-		(pts
 			(xy 123.19 109.22) (xy 123.19 110.49)
 		)
 		(stroke
@@ -2426,6 +2604,26 @@
 			(type default)
 		)
 		(uuid "5924e415-022f-4298-aa8f-a008b75165b2")
+	)
+	(wire
+		(pts
+			(xy 97.79 92.71) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59554930-082f-49d0-9826-cc786778ca3f")
+	)
+	(wire
+		(pts
+			(xy 102.87 97.79) (xy 107.95 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649a01e9-b7c8-4484-98e7-344ed885f34e")
 	)
 	(wire
 		(pts
@@ -2459,16 +2657,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 97.79) (xy 107.95 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "881948a1-fe6f-49a4-b244-36a85ea64efc")
-	)
-	(wire
-		(pts
 			(xy 133.35 104.14) (xy 133.35 102.87)
 		)
 		(stroke
@@ -2476,6 +2664,16 @@
 			(type default)
 		)
 		(uuid "8d0316fe-09bf-42c5-b62c-de28f813cf72")
+	)
+	(wire
+		(pts
+			(xy 100.33 100.33) (xy 102.87 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f937f9-79df-4dfa-8135-6bb9d77495f2")
 	)
 	(wire
 		(pts
@@ -2509,6 +2707,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 92.71) (xy 102.87 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b098a0de-e953-45ad-a79a-7728a42c410e")
+	)
+	(wire
+		(pts
 			(xy 152.4 83.82) (xy 152.4 76.2)
 		)
 		(stroke
@@ -2519,6 +2727,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 100.33) (xy 100.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b62bfb4d-bf7f-4990-8b29-3ec62dc67efc")
+	)
+	(wire
+		(pts
 			(xy 151.13 81.28) (xy 154.94 81.28)
 		)
 		(stroke
@@ -2526,6 +2744,16 @@
 			(type default)
 		)
 		(uuid "bdad6216-650d-4c2a-a33c-3110467a9ae6")
+	)
+	(wire
+		(pts
+			(xy 102.87 97.79) (xy 102.87 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c47e507e-acc4-4c73-b515-f5d22574693c")
 	)
 	(wire
 		(pts
@@ -2556,6 +2784,16 @@
 			(type default)
 		)
 		(uuid "d02ef2c2-b7cc-4670-8054-47da36bf72bd")
+	)
+	(wire
+		(pts
+			(xy 102.87 95.25) (xy 107.95 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b2b2af-28c3-4983-b127-b51204a81ec5")
 	)
 	(wire
 		(pts
@@ -2639,7 +2877,7 @@
 	)
 	(hierarchical_label "PoE-"
 		(shape output)
-		(at 104.14 97.79 180)
+		(at 97.79 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2716,7 +2954,7 @@
 	)
 	(hierarchical_label "PoE+"
 		(shape output)
-		(at 104.14 95.25 180)
+		(at 97.79 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3234,6 +3472,99 @@
 			(project "wled-poe"
 				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c/2a81efd8-e7a2-4b19-b6cf-c2a8f6919ea0"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 100.33 96.52 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a672a6bf-9fed-4105-b90f-47e24653a85c")
+		(property "Reference" "D29"
+			(at 98.298 95.3516 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMAJ58A"
+			(at 98.298 97.663 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2980408"
+			(at 100.33 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e448edb5-5e38-40e4-bccb-99718c86a37b")
+		)
+		(pin "1"
+			(uuid "c3f8d180-8a3f-491e-9f7b-ef39ad22e776")
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c/2a81efd8-e7a2-4b19-b6cf-c2a8f6919ea0"
+					(reference "D29")
 					(unit 1)
 				)
 			)
