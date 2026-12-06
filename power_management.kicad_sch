@@ -3996,10 +3996,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "1c618c0e-bf3a-4e3e-8ed7-3bc4bf6a03c8")
 		(property "Reference" "C16"
 			(at 67.564 95.25 90)

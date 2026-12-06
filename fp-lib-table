@@ -7,4 +7,5 @@
 	(lib (name "Package_DFN_FET") (type "KiCad") (uri "${KIPRJMOD}/lib/Package_DFN_FET.pretty") (options "") (descr ""))
 	(lib (name "Connector_Jing") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Jing.pretty") (options "") (descr ""))
 	(lib (name "Case") (type "KiCad") (uri "${KIPRJMOD}/lib/Case.pretty") (options "") (descr ""))
+	(lib (name "Fuse_Holder_Littlefuse") (type "KiCad") (uri "${KIPRJMOD}/lib/Fuse_Holder_Littlefuse.pretty") (options "") (descr ""))
 )

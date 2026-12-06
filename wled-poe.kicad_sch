@@ -279,16 +279,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 80.01) (xy 158.75 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bc32b39-855a-49ac-bafe-51ae0fdf786b")
-	)
-	(wire
-		(pts
 			(xy 154.94 129.54) (xy 154.94 116.84)
 		)
 		(stroke
@@ -306,6 +296,16 @@
 			(type default)
 		)
 		(uuid "94876aa8-bfc1-4f70-9f84-f50e3d7cbaa0")
+	)
+	(wire
+		(pts
+			(xy 149.86 80.01) (xy 158.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "966ceb0d-450a-4c7d-a332-c4b4d011bec9")
 	)
 	(wire
 		(pts
@@ -329,7 +329,7 @@
 	)
 	(wire
 		(pts
-			(xy 150.495 68.58) (xy 161.29 68.58)
+			(xy 149.86 68.58) (xy 161.29 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1037,7 +1037,7 @@
 	)
 	(sheet
 		(at 123.19 66.04)
-		(size 27.305 16.51)
+		(size 26.67 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1104,7 +1104,7 @@
 			)
 		)
 		(pin "VLED" output
-			(at 150.495 68.58 0)
+			(at 149.86 68.58 0)
 			(uuid "52cfd3f0-6d7a-4bd5-8a64-9a31fc547115")
 			(effects
 				(font
@@ -1124,7 +1124,7 @@
 			)
 		)
 		(pin "VLED_PGOOD" output
-			(at 150.495 80.01 0)
+			(at 149.86 80.01 0)
 			(uuid "41351559-40bf-40b5-b136-0a5abf358728")
 			(effects
 				(font

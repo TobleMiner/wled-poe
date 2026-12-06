@@ -1882,7 +1882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "Fuse_Holder_Littlefuse:OMNI-BLOK-155900"
 			(at 81.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1914,7 +1914,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C377290"
+		(property "LCSC" "C108518"
 			(at 81.28 82.55 0)
 			(hide yes)
 			(show_name no)
