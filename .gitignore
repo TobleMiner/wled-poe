@@ -1,0 +1,10 @@
+fp-info-cache
+*.log
+_autosave-*
+*-rescue.dcm
+*.bak
+/*.zip
+*.xml
+wled-poe
+*.lck
+*-backups/

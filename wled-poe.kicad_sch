@@ -1,0 +1,1150 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a4ec70fc-c78f-4450-a788-ba59ea16e39c")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Case:1455L1601"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CASE"
+				(at -3.302 2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1455L1601"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Case:1455L1601"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/C700/1455L1601.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1455L1601_0_0"
+				(rectangle
+					(start -5.588 1.27)
+					(end 5.588 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "RX/TX swapped for\nnicer layout"
+		(exclude_from_sim no)
+		(at 101.346 114.808 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a870c2f4-ed89-45b8-80ab-c49829a03670")
+	)
+	(junction
+		(at 118.11 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65806ae7-5912-4d46-84b4-e77b869a96a4")
+	)
+	(wire
+		(pts
+			(xy 149.86 97.79) (xy 152.4 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0136249a-6efb-45e0-907a-f405e60698b2")
+	)
+	(wire
+		(pts
+			(xy 95.25 104.14) (xy 123.19 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "185e5b31-673b-4e42-880d-b4c966b2daa8")
+	)
+	(wire
+		(pts
+			(xy 123.19 72.39) (xy 111.76 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b9a041e-8914-4f3d-8337-c0711701e5d8")
+	)
+	(wire
+		(pts
+			(xy 152.4 127) (xy 72.39 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f4e6b79-d147-483e-be88-cd8cda397ea8")
+	)
+	(wire
+		(pts
+			(xy 149.86 110.49) (xy 163.83 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28024bd8-a306-4ffe-b5e4-d796c117eecb")
+	)
+	(wire
+		(pts
+			(xy 152.4 97.79) (xy 152.4 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d041ebb-0e29-4fc5-8648-e0541d1cfae2")
+	)
+	(wire
+		(pts
+			(xy 161.29 90.17) (xy 161.29 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f257664-dc91-4823-a8f0-676ea0866715")
+	)
+	(wire
+		(pts
+			(xy 118.11 91.44) (xy 118.11 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345b3a8e-f720-42ab-83a7-ff63f6c49a12")
+	)
+	(wire
+		(pts
+			(xy 95.25 111.76) (xy 123.19 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3541849e-53de-4ae1-860f-29adb165cfe2")
+	)
+	(wire
+		(pts
+			(xy 95.25 99.06) (xy 114.3 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35df19d9-69a2-46ca-aee2-c727c6b2d7dc")
+	)
+	(wire
+		(pts
+			(xy 120.65 88.9) (xy 120.65 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375ab3d2-693b-4670-a58b-afd8322355b3")
+	)
+	(wire
+		(pts
+			(xy 154.94 88.9) (xy 154.94 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3902fbf0-c40d-430d-aa39-e86ba983e4f4")
+	)
+	(wire
+		(pts
+			(xy 111.76 96.52) (xy 95.25 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51e32c60-5f40-43ec-8e5d-f5720dd93ac0")
+	)
+	(wire
+		(pts
+			(xy 120.65 88.9) (xy 154.94 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58619911-4901-4e0d-985f-dadc7535bd04")
+	)
+	(wire
+		(pts
+			(xy 158.75 80.01) (xy 158.75 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6172c35a-4a91-4be6-aa92-1c2f980e4194")
+	)
+	(wire
+		(pts
+			(xy 163.83 90.17) (xy 161.29 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "671c6126-159a-429f-a0cf-54fe10bbec9a")
+	)
+	(wire
+		(pts
+			(xy 95.25 68.58) (xy 118.11 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73cfaf39-9f28-46d8-993e-12fb9ace9c02")
+	)
+	(wire
+		(pts
+			(xy 152.4 91.44) (xy 118.11 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8786ea57-be5d-4f51-89a5-ed963926291e")
+	)
+	(wire
+		(pts
+			(xy 151.13 80.01) (xy 158.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc32b39-855a-49ac-bafe-51ae0fdf786b")
+	)
+	(wire
+		(pts
+			(xy 154.94 129.54) (xy 154.94 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d916e10-d7b8-45f3-b120-e8bc3cc2cd70")
+	)
+	(wire
+		(pts
+			(xy 149.86 119.38) (xy 152.4 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94876aa8-bfc1-4f70-9f84-f50e3d7cbaa0")
+	)
+	(wire
+		(pts
+			(xy 149.86 106.68) (xy 163.83 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "985ee0bb-94a9-4261-a54b-965cef3e00d7")
+	)
+	(wire
+		(pts
+			(xy 72.39 111.76) (xy 76.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f1d3b32-2edb-4c50-ac94-2b27a75f5716")
+	)
+	(wire
+		(pts
+			(xy 150.495 68.58) (xy 161.29 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f97ca48-709e-44e6-a759-dbea98d2810d")
+	)
+	(wire
+		(pts
+			(xy 111.76 72.39) (xy 111.76 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0352496-d7bd-4da9-a7ed-8abdba2988bb")
+	)
+	(wire
+		(pts
+			(xy 120.65 80.01) (xy 123.19 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad65cad1-7433-458d-840b-9b5e2e5ffc0a")
+	)
+	(wire
+		(pts
+			(xy 149.86 100.33) (xy 154.94 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee972bd-954d-4ce0-837e-22b350a34cbd")
+	)
+	(wire
+		(pts
+			(xy 152.4 119.38) (xy 152.4 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff87a59-50ef-42f1-a412-ee4e4284b1bb")
+	)
+	(wire
+		(pts
+			(xy 69.85 109.22) (xy 69.85 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e08123-0d30-4ce7-bc4c-16518603c008")
+	)
+	(wire
+		(pts
+			(xy 114.3 74.93) (xy 123.19 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3c22e52-e07d-4b93-af91-0b141b15fb4c")
+	)
+	(wire
+		(pts
+			(xy 114.3 99.06) (xy 114.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce82b60a-902d-4624-b823-2d23fb96dbef")
+	)
+	(wire
+		(pts
+			(xy 69.85 129.54) (xy 154.94 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3f03b23-efe5-498a-b55e-2bfbdcaed593")
+	)
+	(wire
+		(pts
+			(xy 149.86 104.14) (xy 163.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3b3481-6290-4194-820e-afb6480078c5")
+	)
+	(wire
+		(pts
+			(xy 154.94 116.84) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df81fd0c-b9f9-441f-b8f6-96b92349729a")
+	)
+	(wire
+		(pts
+			(xy 95.25 109.22) (xy 123.19 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e465095f-2a59-48ca-9615-2890ff6ce2ff")
+	)
+	(wire
+		(pts
+			(xy 95.25 106.68) (xy 123.19 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a6181c-6e03-4270-9807-29b1dfd29737")
+	)
+	(wire
+		(pts
+			(xy 69.85 109.22) (xy 76.2 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec604d7a-9853-4828-a669-758d77e042f6")
+	)
+	(wire
+		(pts
+			(xy 72.39 127) (xy 72.39 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee16e603-2ec8-45c0-86ec-b318e23397aa")
+	)
+	(wire
+		(pts
+			(xy 149.86 113.03) (xy 163.83 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f9f7bf-1d67-4d9f-8c2b-bbce0cb6b793")
+	)
+	(wire
+		(pts
+			(xy 158.75 92.71) (xy 163.83 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc29a01c-907f-402a-87e3-1c4fe427a1e9")
+	)
+	(wire
+		(pts
+			(xy 118.11 68.58) (xy 123.19 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fedd7076-3214-4ff0-82ec-b7822ce1f966")
+	)
+	(symbol
+		(lib_id "Case:1455L1601")
+		(at 22.86 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fdddd21a-5a67-471a-9e4b-5852493f2d4a")
+		(property "Reference" "CASE1"
+			(at 22.86 17.5725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1455C801BK"
+			(at 22.86 19.9968 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Case:1455C801BK"
+			(at 22.86 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/C700/1455C801BK.pdf"
+			(at 22.86 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 22.86 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(reference "CASE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 93.98)
+		(size 19.05 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2a81efd8-e7a2-4b19-b6cf-c2a8f6919ea0")
+		(property "Sheetname" "Ethernet"
+			(at 76.2 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 76.2 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PoE+" output
+			(at 95.25 96.52 0)
+			(uuid "3913a9be-1d13-471b-b53a-2a5d504f4939")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PoE-" output
+			(at 95.25 99.06 0)
+			(uuid "3035e20e-4db7-484b-8836-f13268445943")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX+" output
+			(at 95.25 104.14 0)
+			(uuid "b90cd953-07e5-4daf-b18b-207e7bc78406")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX-" output
+			(at 95.25 106.68 0)
+			(uuid "88a78ab3-4df2-4b88-981a-d194717e01ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX+" input
+			(at 95.25 109.22 0)
+			(uuid "712dc4d3-e70f-4d6d-9084-12fb9a040495")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX-" input
+			(at 95.25 111.76 0)
+			(uuid "9468e4c6-7f3b-46d9-932e-c303306c7caf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED1" input
+			(at 76.2 109.22 180)
+			(uuid "786d9cb2-f4a3-46e6-8858-919ed34bdd9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED2" input
+			(at 76.2 111.76 180)
+			(uuid "c4df91fc-40fd-4f1d-8f4c-7f32cf7dee7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 95.25)
+		(size 26.67 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c9832b2-8d68-4db3-bf18-a039e4e71993")
+		(property "Sheetname" "Logic"
+			(at 123.19 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "logic.kicad_sch"
+			(at 123.19 122.5046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT1_DATA" output
+			(at 149.86 104.14 0)
+			(uuid "0abe355f-afa9-479c-a263-65d79548933d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT1_EN" output
+			(at 149.86 106.68 0)
+			(uuid "44bdabd9-539e-4cf6-9b16-07ef814674d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2_DATA" output
+			(at 149.86 110.49 0)
+			(uuid "ceb4449f-ea9e-4987-932d-4f8df8828190")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT2_EN" output
+			(at 149.86 113.03 0)
+			(uuid "a167785e-ab54-402a-95b3-a7c5f8aad333")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RX+" input
+			(at 123.19 109.22 180)
+			(uuid "7380d064-9270-4025-baa6-f3fc7aa0d40c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX-" input
+			(at 123.19 111.76 180)
+			(uuid "eaaec435-16ea-40b9-be32-250e4b14e61a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX+" output
+			(at 123.19 104.14 180)
+			(uuid "32211a96-607b-47bf-a37a-2119f41bd24c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX-" output
+			(at 123.19 106.68 180)
+			(uuid "27cdb415-05d5-4b25-a005-cfcc7720cf51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLED_EN" output
+			(at 149.86 100.33 0)
+			(uuid "b4e7d0ef-9349-4182-955f-1150fc0b6867")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED1" output
+			(at 149.86 116.84 0)
+			(uuid "357cd6fb-53b8-49ba-aaef-e62eb18d19fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED2" output
+			(at 149.86 119.38 0)
+			(uuid "56c15b3a-abc6-4812-99f3-258fa265ff80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VUSB" output
+			(at 149.86 97.79 0)
+			(uuid "23e9b9a1-4059-459c-8818-bb1568c85d6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 87.63)
+		(size 24.13 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a959a2f-16d3-4128-a380-319a2ea30935")
+		(property "Sheetname" "LED out"
+			(at 163.83 86.9184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_out.kicad_sch"
+			(at 163.83 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT1_DATA" input
+			(at 163.83 104.14 180)
+			(uuid "c2e6c756-3588-4cee-9a36-7c749876bea7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT1_EN" input
+			(at 163.83 106.68 180)
+			(uuid "25c85c8e-559d-47df-8207-1af9b5759307")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLED" input
+			(at 163.83 90.17 180)
+			(uuid "a355e41a-618c-48da-8aa6-84e442f2768c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLED_PGOOD" input
+			(at 163.83 92.71 180)
+			(uuid "4fbb0d6b-d3e7-4e5c-9b8b-9244f1f20baf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT2_DATA" input
+			(at 163.83 110.49 180)
+			(uuid "0839120b-eaa9-4044-b359-e3b8d3518531")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT2_EN" input
+			(at 163.83 113.03 180)
+			(uuid "5c3d9309-c6d8-41ee-bf2d-08aba4b81bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 66.04)
+		(size 19.05 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6c619eab-bce2-4401-b04d-a22544858e15")
+		(property "Sheetname" "Power in"
+			(at 76.2 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_in.kicad_sch"
+			(at 76.2 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VIN" output
+			(at 95.25 68.58 0)
+			(uuid "29264866-eff9-403d-8835-428ce7b42d1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 66.04)
+		(size 27.305 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f2bae42a-a74d-4caf-ac21-93fd67557edd")
+		(property "Sheetname" "Power management"
+			(at 123.19 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_management.kicad_sch"
+			(at 123.19 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PoE+" input
+			(at 123.19 72.39 180)
+			(uuid "26771e78-a483-4043-b79d-08a8b95bf405")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PoE-" input
+			(at 123.19 74.93 180)
+			(uuid "a444bb68-e32f-4585-a922-5f59c9371858")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWRIN" input
+			(at 123.19 68.58 180)
+			(uuid "fe95885b-5a74-4b61-a3e8-f835ff1a87b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLED" output
+			(at 150.495 68.58 0)
+			(uuid "52cfd3f0-6d7a-4bd5-8a64-9a31fc547115")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VLED_EN" input
+			(at 123.19 80.01 180)
+			(uuid "5c591fa5-95cf-4ff1-ae8f-e50a5837aa6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VLED_PGOOD" output
+			(at 150.495 80.01 0)
+			(uuid "41351559-40bf-40b5-b136-0a5abf358728")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

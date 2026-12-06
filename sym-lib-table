@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Connector_HanRun") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_HanRun.kicad_sym") (options "") (descr ""))
+	(lib (name "Regulator_PoE_Module") (type "KiCad") (uri "${KIPRJMOD}/lib/Regulator_PoE_Module.kicad_sym") (options "") (descr ""))
+	(lib (name "Regulator_Switching_TI") (type "KiCad") (uri "${KIPRJMOD}/lib/Regulator_Switching_TI.kicad_sym") (options "") (descr ""))
+	(lib (name "Case") (type "KiCad") (uri "${KIPRJMOD}/lib/Case.kicad_sym") (options "") (descr ""))
+)
