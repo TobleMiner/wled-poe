@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "fb609de3-bc2a-4cf6-894b-e60b9b10cb6e")
+		(uuid "306502fb-e697-4893-98dd-96b6d2b72741")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "06da868f-9b73-4c1e-bd3c-a42e58fe3c13")
+		(uuid "82ac38c8-1b98-4a64-b622-fbff502b8bec")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5ac87f92-7c61-4618-a1dc-1624b026866c")
+		(uuid "35a8dbc8-525e-4f8a-99ed-2755de6d204d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "65134f8c-7b43-4744-806e-f96fba6a6872")
+		(uuid "62ae57b2-c150-47ba-8236-97cfef73f1ad")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,13 +59,13 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0fbc011e-a04f-4b5a-a86e-eeea3a147954")
+		(uuid "d7b88aee-d966-4045-b489-59786a9e5848")
 	)
 	(fp_text user "CASE"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "User.1")
-		(uuid "65279230-f4c3-45fc-8b43-c67efb1ec5df")
+		(uuid "8c04f41b-9b3a-4030-a43c-adacc4ff40fc")
 		(effects
 			(font
 				(size 1 1)
@@ -77,7 +77,7 @@
 	(model "${KIPRJMOD}/lib/3rdparty/1455C801.stp"
 		(opacity 0.2000)
 		(offset
-			(xyz 40 -25 6.2)
+			(xyz 40 -25 6.25)
 		)
 		(scale
 			(xyz 1 1 1)
