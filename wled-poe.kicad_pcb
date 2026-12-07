@@ -19605,12 +19605,12 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 		(model "${KIPRJMOD}/lib/3rdparty/C91754.x3d"
 			(offset
-				(xyz 0 0 6.5)
+				(xyz 0 0 6.95)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28955,13 +28955,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/3rdparty/C397334.x3d"
 			(offset
-				(xyz 0 -2 7.5)
+				(xyz 0 -2 7.8)
 			)
 			(scale
 				(xyz 0.97 0.97 0.97)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
