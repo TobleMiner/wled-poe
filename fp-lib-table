@@ -9,4 +9,5 @@
 	(lib (name "Case") (type "KiCad") (uri "${KIPRJMOD}/lib/Case.pretty") (options "") (descr ""))
 	(lib (name "Fuse_Holder_Littlefuse") (type "KiCad") (uri "${KIPRJMOD}/lib/Fuse_Holder_Littlefuse.pretty") (options "") (descr ""))
 	(lib (name "Panels_WLED_PoE") (type "KiCad") (uri "${KIPRJMOD}/lib/Panels_WLED_PoE.pretty") (options "") (descr ""))
+	(lib (name "ToolingHole") (type "KiCad") (uri "${KIPRJMOD}/lib/ToolingHole.pretty") (options "") (descr ""))
 )

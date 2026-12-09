@@ -118,10 +118,10 @@
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
+			(usegerberextensions yes)
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
-			(creategerberjobfile yes)
+			(creategerberjobfile no)
 			(dashed_line_dash_ratio 12)
 			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
@@ -146,9 +146,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "fab")
 		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
@@ -28903,6 +28903,87 @@
 			)
 		)
 	)
+	(footprint "ToolingHole:ToolingHole_JLCSMT"
+		(layer "F.Cu")
+		(uuid "d5f14db5-3a96-4694-943b-fbf4c8a17457")
+		(at 102 102)
+		(property "Reference" "H1"
+			(at 0 0.5 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0008bdf0-866f-47b7-b49a-545232276641")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ToolingHole"
+			(at 0 -0.5 0)
+			(layer "F.Fab")
+			(uuid "dfee17a9-40e0-4a63-a036-4c072db7b4e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08d36341-f9d4-4c80-8a0d-1388275dc820")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02275e0d-1e1c-4ec9-b716-19a829652801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/f507e5ed-08ec-4e9d-be7f-77e9b969dc71")
+		(sheetname "/")
+		(sheetfile "wled-poe.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_text user "tooling hole"
+			(at -7.3 0 0)
+			(layer "F.SilkS")
+			(uuid "851acc01-adef-414d-b2b3-454286b31031")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 1.152 1.152)
+			(drill 1.152)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5bc4c183-c431-45c2-a2f2-cd8b94fb9c78")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "d668f542-e921-4906-88a5-bbb586f69909")
@@ -33413,6 +33494,87 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "ToolingHole:ToolingHole_JLCSMT"
+		(layer "F.Cu")
+		(uuid "f7690cda-b648-4517-9061-124f3ab56dc1")
+		(at 148 178)
+		(property "Reference" "H2"
+			(at 0 0.5 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "39421dcf-8ecd-44ac-a567-235944e8b8b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ToolingHole"
+			(at 0 -0.5 0)
+			(layer "F.Fab")
+			(uuid "44d26445-4868-43ea-8a34-b6504c1ad096")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d093a82-0445-42be-8596-ac55193ba04b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4957579d-e16d-40f0-8b25-52774211b944")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/9d78b8f5-e389-4472-86b0-07d894ab65b9")
+		(sheetname "/")
+		(sheetfile "wled-poe.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_text user "tooling hole"
+			(at 7.3 0 0)
+			(layer "F.SilkS")
+			(uuid "388b31d9-5e98-4995-9101-0343faf140b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 1.152 1.152)
+			(drill 1.152)
+			(layers "*.Cu" "*.Mask")
+			(uuid "251691c2-fdda-4968-a62f-f452e810be81")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
