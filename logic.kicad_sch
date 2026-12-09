@@ -9168,6 +9168,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3035748"
+			(at 118.11 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0720a64b-dc71-4078-8e3d-e2d45f1e16cd")
 		)
@@ -9363,7 +9374,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C602037"
+		(property "LCSC" "C45783"
 			(at 191.77 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9536,6 +9547,17 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol"
+			(at 250.19 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C191023"
 			(at 250.19 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11534,7 +11556,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 144.78 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -12608,6 +12630,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C529580"
+			(at 196.85 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "[1,15,38,39]"
 			(uuid "bcbb6d09-5e43-42ee-939b-75f5542df069")
 		)
@@ -12977,7 +13010,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 121.92 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13069,7 +13102,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 111.76 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13567,6 +13600,17 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol"
+			(at 250.19 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C191023"
 			(at 250.19 85.09 0)
 			(hide yes)
 			(show_name no)

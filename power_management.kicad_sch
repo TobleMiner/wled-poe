@@ -3744,7 +3744,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 182.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3915,7 +3915,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6601,7 +6601,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C307331"
 			(at 182.88 82.55 0)
 			(hide yes)
 			(show_name no)
