@@ -2633,6 +2633,12 @@
 		(uuid "bc9dfbab-e676-4f24-9814-73eea9ae317c")
 	)
 	(junction
+		(at 196.85 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1dfa488-dd7f-44a9-9b06-797c58659d2d")
+	)
+	(junction
 		(at 205.74 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2673,6 +2679,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6a123cc-a445-458f-8372-594b312cf909")
+	)
+	(no_connect
+		(at 76.2 93.98)
+		(uuid "3bed3a04-4758-4d72-8849-6e408673fcb7")
 	)
 	(no_connect
 		(at 104.14 96.52)
@@ -3014,6 +3024,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 111.76) (xy 204.47 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b24e1c-0183-484e-bd33-8c4fb115c759")
+	)
+	(wire
+		(pts
 			(xy 165.1 88.9) (xy 166.37 88.9)
 		)
 		(stroke
@@ -3144,6 +3164,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 111.76) (xy 196.85 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d2ab9f8-6e1c-4da1-8cfd-d7fa9696ea65")
+	)
+	(wire
+		(pts
 			(xy 257.81 88.9) (xy 259.08 88.9)
 		)
 		(stroke
@@ -3234,7 +3264,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 111.76) (xy 204.47 111.76)
+			(xy 189.23 111.76) (xy 196.85 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6598,6 +6628,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 196.85 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae3bbdb9-a74e-4722-b3c7-d1f6cdc57f7f")
+		(property "Reference" "#FLG04"
+			(at 196.85 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 196.85 117.1631 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 196.85 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89fa0c5a-100b-4514-b7d1-73ae0a79b90e")
+		)
+		(instances
+			(project "wled-poe"
+				(path "/a4ec70fc-c78f-4450-a788-ba59ea16e39c/f2bae42a-a74d-4caf-ac21-93fd67557edd"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 157.48 114.3 0)
 		(mirror x)
@@ -7389,7 +7497,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RT5300/5400"
+		(property "Value" "RT5300B/5400B-24V"
 			(at 89.916 99.06 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7743,7 +7851,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f03c75f2-684e-40eb-9842-c107da247cae")
 		(property "Reference" "NT1"
 			(at 189.992 113.0878 90)
@@ -7757,7 +7864,7 @@
 			)
 		)
 		(property "Value" "NetTie_2"
-			(at 189.992 115.5121 90)
+			(at 180.34 115.824 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
